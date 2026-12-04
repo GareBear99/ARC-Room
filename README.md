@@ -60,7 +60,7 @@ Open it directly:
 stonewalker/index.html
 ```
 
-It is the stable rigged v4 build, plus the v5 WebGL migration plan (`stonewalker/WEBGL_V5_MIGRATION_PLAN.md`). The next code pass moves its canvas triangle renderer to true WebGL (GPU mesh buffers, shader rig deformation, perspective camera, WebXR-ready structure). See `stonewalker/README.md` for its controls.
+It holds two builds of the same room. `stonewalker/index.html` is the stable rigged v4 build (canvas triangle renderer). `stonewalker/Stonewalker_WebGL_v5.html` is the true WebGL v5 build: GPU mesh buffers, shader rig deformation, perspective camera, 333K source faces reduced to 1,500 GPU triangles. The v5 migration plan lives in `stonewalker/WEBGL_V5_MIGRATION_PLAN.md`. See `stonewalker/README.md` for both builds and their controls.
 
 
 ## Core commands
@@ -173,6 +173,7 @@ ARC-Room/
 │  └─ pyramid.obj
 ├─ stonewalker/
 │  ├─ index.html
+│  ├─ Stonewalker_WebGL_v5.html
 │  ├─ README.md
 │  ├─ manifest.json
 │  └─ WEBGL_V5_MIGRATION_PLAN.md
