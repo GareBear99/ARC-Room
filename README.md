@@ -50,6 +50,19 @@ python3 -m http.server 5173
 
 No package install is required.
 
+## Stonewalker room
+
+The repo also includes the Stonewalker AI Room, the prototype ARC-Room was built from, in `stonewalker/`. It is a separate application: a working AI room with actors that walk around in it, governed by the fixed-tick ARC governor.
+
+Open it directly:
+
+```txt
+stonewalker/index.html
+```
+
+It is the stable rigged v4 build, plus the v5 WebGL migration plan (`stonewalker/WEBGL_V5_MIGRATION_PLAN.md`). The next code pass moves its canvas triangle renderer to true WebGL (GPU mesh buffers, shader rig deformation, perspective camera, WebXR-ready structure). See `stonewalker/README.md` for its controls.
+
+
 ## Core commands
 
 ```txt
@@ -158,6 +171,11 @@ ARC-Room/
 ├─ sample_models/
 │  ├─ cube.obj
 │  └─ pyramid.obj
+├─ stonewalker/
+│  ├─ index.html
+│  ├─ README.md
+│  ├─ manifest.json
+│  └─ WEBGL_V5_MIGRATION_PLAN.md
 └─ docs/
    ├─ COMMANDS.md
    ├─ OBJECT_SCHEMA.md

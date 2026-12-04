@@ -1,0 +1,6 @@
+{
+  "name": "Stonewalker AI Room WebGL v5 Package",
+  "status": "stable v4 runtime plus v5 WebGL migration plan",
+  "entry": "index.html",
+  "next_renderer": "WebGL"
+}
